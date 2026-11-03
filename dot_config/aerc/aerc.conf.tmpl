@@ -168,7 +168,7 @@ address-book-cmd=
 # subject which contains "text". Use header,~regex to match against a regex.
 subject,~^\[PATCH=awk -f {{ .chezmoi.homeDir }}/.local/share/aerc/filters/hldiff
 text/html=w3m -T text/html
-text/*=awk -f {{ .chezmoi.homeDir }}/.local/share/aerc/filters/plaintext
+text/*=awk -f {{ .chezmoi.homeDir }}/.local/share/aerc/filters/plaintext | wrap
 #image/*=catimg -w $(tput cols) -
 
 [triggers]
