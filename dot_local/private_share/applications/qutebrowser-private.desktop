@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=qutebrowser (private)
+GenericName=Private Browsing
+Comment=qutebrowser im Private Mode
+Icon=qutebrowser
+Type=Application
+Categories=Network;WebBrowser;
+Exec=qutebrowser --target private-window %u
+Terminal=false
+StartupWMClass=qutebrowser
+Keywords=incognito;private;browser;
