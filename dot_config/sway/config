@@ -148,10 +148,10 @@ output $dp1 pos 1920 0 scale 1.25
 output $dp2 pos 1920 0 scale 1.25
 
 # assign workspaces to preferred outputs
-workspace $ws1 output $dp2
-workspace $ws2 output $dp2
-workspace $ws3 output $dp2
-workspace $ws4 output $dp2
+workspace $ws1 output $dp2 $dp1 $internal
+workspace $ws2 output $dp2 $dp1 $internal
+workspace $ws3 output $dp2 $dp1 $internal
+workspace $ws4 output $dp2 $dp1 $internal
 workspace $ws5 output $internal
 workspace $ws6 output $internal
 workspace $ws7 output $internal
@@ -315,8 +315,6 @@ exec pamac-tray
 exec blueman-applet
 exec_always ff-theme-util
 exec_always fix_xcursor
-exec_always ~/.config/sway/manage_workspaces.sh
-exec swaymsg -m 'output *' | while read -r line; do ~/.config/sway/manage_workspaces.sh; done
 exec waybar
 exec swaync
 
